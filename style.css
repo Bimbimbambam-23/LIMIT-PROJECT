@@ -1,0 +1,11 @@
+/* Hanya tambahan di luar Bootstrap */
+:root { --navy: #14213d; }
+.bg-navy { background: var(--navy); }
+.logo { width: 42px; height: 42px; object-fit: contain; }
+.narrow { max-width: 760px; }
+.room { transition: border-color .15s; }
+.room:hover, .room:focus-visible { border-color: var(--bs-primary); }
+th button { all: unset; cursor: pointer; font-weight: 600; white-space: nowrap; }
+th button:focus-visible { outline: 2px solid var(--bs-primary); }
+#toast { z-index: 1080; width: min(92vw, 420px); }
+#qrBody img, #qrBody canvas { max-width: 100%; height: auto; margin: auto; }
